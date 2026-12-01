@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300">
+<defs>
+ <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="420" height="300" rx="28" fill="#111"/>
+<g filter="url(#glow)" stroke-width="5" stroke-linejoin="round">
+ <path d="M68 125 L28 98 L30 153 Z M150 125 L190 98 L188 153 Z" fill="#ff39d2" stroke="#ff39d2"/>
+ <rect x="65" y="76" width="90" height="100" rx="28" fill="#ff39d2" stroke="#fff"/>
+ <path d="M245 95 L215 70 L220 120 Z M340 95 L370 70 L365 120 Z" fill="#39f5ff" stroke="#39f5ff"/>
+ <rect x="240" y="48" width="105" height="95" rx="30" fill="#39f5ff" stroke="#fff"/>
+ <path d="M90 220 C65 180 105 165 130 195 C155 165 195 180 170 220 C150 250 110 250 90 220Z" fill="#d7ff36" stroke="#fff"/>
+ <path d="M275 220 C250 180 290 165 315 195 C340 165 380 180 355 220 C335 250 295 250 275 220Z" fill="#ff9d27" stroke="#fff"/>
+</g>
+<g fill="#111" stroke="#fff" stroke-width="4"><circle cx="95" cy="112" r="6"/><circle cx="125" cy="112" r="6"/><path d="M94 140 Q110 155 128 140" fill="none"/><circle cx="273" cy="85" r="6"/><circle cx="310" cy="85" r="6"/><path d="M273 112 Q292 127 312 112" fill="none"/></g>
+<g fill="#fff" font-family="Arial" font-weight="bold" font-size="17"><text x="210" y="282" text-anchor="middle">DULCES • COLOR • PILUSO</text></g>
+</svg>
